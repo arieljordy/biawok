@@ -1,0 +1,32 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Traduction du langage des signes",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "test",
+    "start": "nodemon index.js",
+    "serve": "node index.js"
+  },
+  "keywords": [
+    "traduction"
+  ],
+  "author": "Jordy ELLANGMANE",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "connect-redis": "^9.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.3.2",
+    "express-session": "^1.19.0",
+    "helmet": "^8.1.0",
+    "mediasoup": "^3.18.0",
+    "redis": "^5.12.1",
+    "socket.io": "^4.8.3"
+  }
+}
